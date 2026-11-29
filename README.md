@@ -47,7 +47,23 @@ The optional [playful vlog preset](.agents/skills/vlog-edit/references/personal-
 
 **What you receive from this workflow:** a playable versioned MP4, the actual editable project/render commands, source-to-output mapping, a request checklist, validation evidence and a concise pending-asset list. The uncut compilation is a separate deliverable when requested. A final export uses the requested/source-appropriate resolution after review or an explicit final request. No private footage, meme bank, music, proprietary fonts or AI subscription is included.
 
-This skill guides an assistant using FFmpeg or another configured compositor. It does **not** add a one-click multi-track vlog editor to the existing portrait browser UI or ship a new executable vlog timeline engine. The other six skills and three portrait templates remain available.
+This skill guides an assistant using FFmpeg or another configured compositor. It does **not** add a one-click multi-track vlog editor to the existing portrait browser UI or ship a new executable vlog timeline engine. The existing skills and three portrait templates remain available.
+
+## White Story Reel skill
+
+Use [white-story-reel](.agents/skills/white-story-reel/SKILL.md) for a **9:16 personal story** with static white Helvetica Neue Bold in two sizes, large words behind the actual speaker, selected full-screen B-roll, natural colour, gentle 1.01× pacing, and rounded pop/magic accents.
+
+![Illustrated White Story Reel layout](assets/previews/white-story-reel-layout.png)
+
+```text
+Use $white-story-reel with my new story.
+Talking footage: [PATH]
+Personal B-roll: [FOLDER]
+Licensed Helvetica Neue Bold: [FONT PATH]
+Optional saved local reference: [PROJECT PATH]
+```
+
+The public package provides a prepared-media compositor, absolute-speed timing helper, original sound generator, measured style settings and a [copyable prompt](prompts/white-story-reel.md). It supports 540×960 previews and 1080×1920 exports. Prepare a clean base, synchronized real subject matte, selected B-roll and frame-timed captions using the [project format](.agents/skills/white-story-reel/references/project-format.md). It does not automatically transcribe, choose footage, generate a matte, or add a fourth template to the existing browser editor. Install `requirements.txt` and `requirements-portrait.txt` in the project environment. Personal footage, exact saved project and proprietary fonts stay local; the sound effects are generated from original code.
 
 ## Pale Yellow Reel skill
 

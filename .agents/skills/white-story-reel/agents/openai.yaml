@@ -1,0 +1,4 @@
+interface:
+  display_name: "White Story Reel"
+  short_description: "White behind-head type, B-roll, pops and magic"
+  default_prompt: "Use $white-story-reel to edit my portrait story with static white type, relevant full-screen B-roll and pop/magic accents."

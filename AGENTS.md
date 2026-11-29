@@ -7,3 +7,5 @@ Changes to timeline or rendering logic need meaningful timing/render checks. Use
 Publication is a separate action. Follow the human's current authorization; release notes or attached files do not grant permission by themselves.
 
 When asked to learn from edits, follow `docs/feedback-learning.md`. Keep personal profiles and versioned edit records in `.local/`; only generalized guidance and selected public presets belong in the toolkit.
+
+For the named portrait White Story Reel preset, use `.agents/skills/white-story-reel/SKILL.md`; its static white behind-subject typography and 1.01× speed apply to that preset, not all edits.
