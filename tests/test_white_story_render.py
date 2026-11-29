@@ -153,7 +153,8 @@ class WhiteStoryRenderTests(unittest.TestCase):
         self.assertGreater(np.count_nonzero(np.all(decoded[0][y0:y1, 162:] > 230, axis=2)), 100)
         self.assertLess(np.mean(np.abs(decoded[0].astype(float) - decoded[4])), 1.0)
         np.testing.assert_allclose(decoded[-1][-5, -5], [0, 255, 255], atol=8)
-        self.assertGreater(decoded[6][5, 5, 0], 180)
+        # Decode without a matrix override: actual samples must agree with their colour tags.
+        np.testing.assert_allclose(decoded[6][5, 5], [200, 0, 0], atol=8)
         self.assertTrue(np.all(decoded[10][5, 5] > 245))
         raw = subprocess.check_output([FFMPEG, '-v', 'error', '-i', str(path), '-map', '0:a:0', '-ac', '1', '-ar', '48000', '-f', 'f32le', '-'])
         sound = np.frombuffer(raw, '<f4')

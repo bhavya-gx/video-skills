@@ -468,9 +468,12 @@ def render(project, output, still_frames=(), stills_only=False):
             writer = subprocess.Popen([FFMPEG, '-nostdin', '-v', 'error', '-n',
                 '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{width}x{height}', '-r', '30', '-i', 'pipe:0',
                 '-i', str(project['audio']), '-map', '0:v:0', '-map', '1:a:0',
+                # Raw Pillow frames are full-range RGB. Do not rely on platform-dependent
+                # automatic RGB-to-YUV matrix selection before attaching Rec.709 metadata.
+                '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p',
                 '-c:v', 'libx264', '-preset', 'medium', '-crf', '16' if width == 1080 else '18',
                 '-threads', '2', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709',
-                '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-ac', '2',
+                '-colorspace', 'bt709', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-ac', '2',
                 '-frames:v', str(frames), '-t', f'{frames/30:.9f}', '-movflags', '+faststart',
                 str(candidate)], stdin=subprocess.PIPE, stderr=writer_log)
         shot_by_start = {s['start_frame']: s for s in project['broll']}
