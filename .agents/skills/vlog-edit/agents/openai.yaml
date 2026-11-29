@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vlog Edit"
+  short_description: "Edit weekly vlogs and retain approved editorial preferences"
+  default_prompt: "Use $vlog-edit to assemble my weekly vlog and apply my saved editing profile."

@@ -1,0 +1,45 @@
+---
+name: vlog-edit
+description: Edit multi-clip weekly YouTube vlogs with source-anchored revisions, contextual reactions, readable screen demos, consistent sound, and a saved editorial profile. Use for long-form vlog assembly and revisions, not the portrait reel template renderer.
+---
+
+Use the repository root and its virtual environment. Read `docs/feedback-learning.md`, the project's saved editorial profile, and its latest version manifest before editing. Use [project records](references/project-records.md) to retain source/output anchors. The optional [personal vlog preset](references/personal-vlog-preset.md) reproduces the included playful pink/yellow style when the user chooses it; it is not a universal style requirement.
+
+This is an agent-guided editing workflow. Assemble with available FFmpeg tools or another explicitly configured compositor and save the actual render commands/project. The existing `reelkit` browser editor remains a portrait template editor: do not pass an arbitrary vlog timeline to it or claim it has multi-track vlog controls.
+
+## Establish the current edit
+
+- Inspect real duration, orientation, resolution, frame rate, colour and audio streams; names and thumbnails are not enough. Inventory supplied clips and detected duplicates without deleting originals.
+- Keep original media and previous exports. When requested, keep a separate uncut assembly in supplied order at 1x with original audio; an edited draft must not replace it.
+- Resolve every timestamp against the user's named review version before inserting clips or changing speed. Locate the original clip and spoken/visible cue, then move that anchor through subsequent edits. Do not reuse a previous vlog's timecodes.
+- Read any current “wait,” “brainstorm first,” “no other changes,” draft-only or final-export instruction literally. A short selection answer applies to the active option set; missing assets stay explicitly pending and cancelled choices are removed.
+
+## Cut for meaning
+
+Use transcript, waveform, and actual playback together. Trim authorized empty pauses, false starts, filler and duplicate takes; retain complete words and deliberate expressions. A broad ASR can hide repeated syllables or misplace a boundary. Check a narrow phrase on both sides of uncertain joins. Prefer preserving a few frames to cutting an initial consonant or the end of a punchline.
+
+Keep natural speed unless the user requests a change. Apply speed and warmth to anchored source ranges. Record the actual mix/strength once; “30% warmer” is not permission to compound the same grade on each revision. Noise cleanup must preserve voice character and account for processing latency.
+
+## Make effects contextual
+
+Dates appear when the day is introduced, with the agreed style and entrance sound. A buffer belongs to an actual comic thinking pause and ends when speech resumes. A pink reaction frame or punch-in follows a visible mistake, aside or realization. Ordinary breaths and sincere explanations need neither.
+
+For memes, inspect the animation and any baked-in text, match the actual setup, and respect the user's bank and approval process. If they request three options first, supply three text options for each cue and wait for selection. For standalone reactions, finish the setup, pause the vlog picture and speech, show the chosen reaction (normally no more than three seconds), then resume the retained words. A user-requested full-frame overlay during speech is a different operation. Silent GIFs do not contain dialogue; document any added sound. Record asset provenance and do not promise that third-party memes are claim-free.
+
+Keep text wording, font, scale, colour, placement, backing and entrance sound consistent with the saved profile. A local screenshot correction does not authorize redesigning every caption. Do not introduce unsolicited jokes or change fundamental editing rules.
+
+## Compose and mix
+
+- Fill the requested canvas with meaningful picture. Follow the user's fit preference explicitly: crop-to-fill, extend/stretch, or an approved alternate composition. Never add blurred fill as an automatic fallback. If an essential face or built-in caption would be lost, inspect an alternative rather than silently crop it out.
+- In every reaction zoom, check the face throughout entrance, hold and exit. Track its position when a fixed crop drifts; preserve headroom, chin and the relevant action.
+- Supporting B-roll follows the spoken cue and keeps the speaker's face clear. Screen recordings need enough area to read: when requested, allocate at least one-third of the frame, move the speaker aside, and crop empty margins rather than interface controls. Preserve demo playback continuity through cuts.
+- Keep dialogue intelligible, useful native reactions audible and music coherent across picture cuts. Duck the bed under speech, use brief intentional music-only sections, and blend intro/body music without fading the voice unnecessarily. Verify the licence for a selected music asset and store its source; royalty-free is not automatically public domain.
+- Trigger one sound per continuous caption/effect, even if its footage crosses a picture cut. Avoid stacking the old sound during revisions.
+
+## Review and deliver
+
+Maintain a checklist linking each user request to its source anchor, implementation, output time and verification. Check moving crops, full words at joins, cue timing, text readability, known pending placeholders, selected music and source audio. Use full-decode/format checks plus editorial inspection; a valid MP4 alone is not proof that the requested edit is right. When available, `python -m reelkit check` can flag technical issues, but its short-reel pause thresholds are review signals, not authority to delete a vlog's meaningful quiet moment.
+
+Render to a candidate, verify picture/audio duration and sync, then save the requested version name. Preview before a high-quality final unless the user already requests final; use source-appropriate resolution and codec settings and disclose any source limitations. Deliver the playable video, editable project/render recipe, version/source mapping, request checklist and concise notes on unresolved assets. Replace a previous final only when authorized, retaining a recoverable prior export.
+
+Persist approved standing preferences using `docs/feedback-learning.md`. Keep project choices local. Nothing here runs in the background or learns from chats it cannot access; future runs reuse the saved files when loaded.
