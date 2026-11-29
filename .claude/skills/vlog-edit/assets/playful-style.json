@@ -1,0 +1,35 @@
+{
+  "preset": "playful-vlog",
+  "role": "Editorial settings, not an executable compositor configuration",
+  "canvas": {"width": 1920, "height": 1080, "fps": 30, "scale_geometry_proportionally": true},
+  "body_font": {"family": "Helvetica Neue", "face": "Bold Italic", "size_px": 54, "reference_ttc_index": 3, "bundled": false},
+  "commentary": {
+    "pink": {"colour": "#E4C0CD", "anchor": "top-right", "right_edge": 1710, "y": 150, "wrapping": "parentheses"},
+    "yellow": {"colour": "#FFF2B3", "anchor": "top-left", "x": 210, "y": 830, "wrapping": "parentheses"},
+    "shadow": false,
+    "text_backing": false,
+    "outline": false,
+    "entrance_sound": "approved local soft pop",
+    "sound_count_per_continuous_caption": 1
+  },
+  "center_labels": {
+    "colour": "#FBFCF8",
+    "alignment": "center",
+    "ink_center": [960, 540],
+    "font": "Helvetica Neue Bold Italic",
+    "size_px": 54,
+    "shadow": false,
+    "text_backing": false,
+    "date": {"sound": "approved local magic sparkle", "trigger": "actual day introduction", "verified_date_required": true, "wrapping": "single literal asterisk at each end"},
+    "activity": {"sound": "approved local pop", "wrapping": "single literal asterisk at each end"}
+  },
+  "reaction_frame": {"colour": "#E4C0CD", "trigger": "visible comic mistake, aside or realization", "face_tracking": "verify throughout entrance, hold and exit"},
+  "buffer": {"trigger": "actual comic thinking pause", "stop": "speech resumes", "sound": "approved local error/loading sound"},
+  "memes": {"selection": "inspect available bank and follow current approval instructions", "default_max_seconds": 3, "moving": true, "standalone_mode": "pause vlog picture and speech, then resume retained words", "fit": "extend to fill; no blurred background or black bars; preserve essential text"},
+  "broll": {"shape": "borderless rectangle", "timing": "spoken or visible source cue", "keep_speaker_face_clear": true},
+  "screen_demo": {"minimum_canvas_area_fraction_when_requested": 0.3333333333333333, "speaker": "move aside while preserving face", "crop": "empty margins, never meaningful controls"},
+  "picture": {"aspect": "16:9", "fill": "edge-to-edge", "blurred_fill": false, "default_creative_grade": "none", "default_speech_speed": 1},
+  "audio": {"music": "continuous across related picture cuts and ducked under voice", "intro_handoff": "blend music stems while preserving voice and intentional effects", "exact_assets": "local, selected per project"},
+  "source_mapping": "Anchor cuts, effects and grades to source ranges and cues; remap output times after edits",
+  "authority": "Current explicit user instructions override this selected preset. One-off songs, warmth ranges, cuts and memes stay in the versioned project."
+}

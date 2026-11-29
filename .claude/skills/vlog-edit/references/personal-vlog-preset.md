@@ -2,7 +2,9 @@
 
 Apply only when selected or when a local editorial profile already specifies it. The user's latest explicit instruction overrides this preset. This is a style recipe, not a bundle of personal footage, copyrighted meme GIFs, music or proprietary fonts.
 
-At 1920x1080, use Helvetica Neue Bold Italic 54px for casual asides when the user has the licensed font. If unavailable, disclose a proposed substitution before locking the look. Pink is `#E4C0CD`, aligned to right edge1710 at y150. Pale yellow is `#FFF2B3`, bottom-left x210/y830. Scale positions and type proportionally for other output sizes. White activity/date labels sit centered in the frame. Activity labels use literal asterisks, such as `*lunch*`; pink/yellow commentary uses parentheses.
+The matching [playful-style.json](../assets/playful-style.json) records machine-readable geometry and treatment settings. The project initializer copies both this profile and those settings when `--preset playful` is selected. It does not choose the actual jokes, sounds or source ranges.
+
+At 1920x1080, use Helvetica Neue Bold Italic 54px for casual asides when the user has the licensed font. If unavailable, disclose a proposed substitution before locking the look. Pink is `#E4C0CD`, aligned to right edge1710 at y150. Pale yellow is `#FFF2B3`, bottom-left x210/y830. Scale positions and type proportionally for other output sizes. White/ivory activity and date labels use `#FBFCF8`, the same 54px face, and visible lettering centered on x960/y540. They use literal asterisks, such as `*lunch*` or `*nov 27*`; pink/yellow commentary uses parentheses. Didot remains available for a separately designed title, not an automatic replacement for these labels.
 
 No dark text backing, boxes or shadows. Keep usual size and corners; readability concerns do not authorize changing the established design. Small pink labels below a B-roll panel are an explicit local exception. Use the user's approved local soft pop once per caption entrance, and the approved sparkle for a date introduction; if those assets are absent, identify the missing sound instead of silently substituting.
 

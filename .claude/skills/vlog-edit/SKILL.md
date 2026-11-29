@@ -5,7 +5,20 @@ description: Edit multi-clip weekly YouTube vlogs with source-anchored revisions
 
 Use the repository root and its virtual environment. Read `docs/feedback-learning.md`, the project's saved editorial profile, and its latest version manifest before editing. Use [project records](references/project-records.md) to retain source/output anchors. The optional [personal vlog preset](references/personal-vlog-preset.md) reproduces the included playful pink/yellow style when the user chooses it; it is not a universal style requirement.
 
+An installed personal copy may include `assets/local-reference.json` pointing to its owner's local profile and checked projects. Use those files for that owner's edits when relevant, preserving the distinction between current project instructions and standing preferences. Local paths and personal reference media are not part of the public package.
+
 This is an agent-guided editing workflow. Assemble with available FFmpeg tools or another explicitly configured compositor and save the actual render commands/project. The existing `reelkit` browser editor remains a portrait template editor: do not pass an arbitrary vlog timeline to it or claim it has multi-track vlog controls.
+
+## Start from a saved template
+
+```sh
+python SKILL_DIR/scripts/create_project.py --out /path/to/new-vlog \
+  --preset playful --sources /path/to/first.mov /path/to/second.mov
+```
+
+Alternatively select `--profile /path/to/editorial-profile.md` instead of `--preset playful`. The standard-library initializer creates a local source inventory, separate uncut plan, selected profile, versioned timeline/effect/audio/request records and a pending delivery checklist. The playful preset's measured settings come from [assets/playful-style.json](assets/playful-style.json). Custom profiles do not inherit those settings. Existing project folders are never overwritten.
+
+These records still need inspected source ranges, real word/action anchors and compositor commands. No footage is copied and no `LATEST.json` or passing validation is manufactured. Follow the current request when deciding whether to apply effects or propose options first; do not turn a previous vlog's temporary approval process into a universal rule.
 
 ## Establish the current edit
 

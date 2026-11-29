@@ -22,6 +22,15 @@ Astra, Codex and Claude Code need your own access. The model is not included and
 
 ## Weekly Vlog Edit skill
 
+Both landscape styles now include project starters. Ask the assistant to initialize the relevant template, or run:
+
+| Saved style | Create a fresh local project |
+| --- | --- |
+| **Choosing Video** — Playfair behind the speaker, pale-yellow subtitles, floating cards | `python .agents/skills/choosing-video/scripts/create_project.py --out .local/my-choosing-edit` |
+| **Playful Vlog** — pink reactions, yellow asides, centered dates and contextual memes | `python .agents/skills/vlog-edit/scripts/create_project.py --out .local/my-vlog --preset playful` |
+
+Use `.claude/skills/` instead for the identical Claude package. The starters create editable plans and saved settings, preserve original media and refuse to overwrite a project. An assistant still prepares footage, timing, sound and the actual render. No private music, footage or meme bank is included. [Choosing prompt](prompts/choosing-video.md) · [Vlog prompt](prompts/vlog-edit.md)
+
 Use the repository template or [download the current main branch](https://github.com/bhavya-gx/video-skills/archive/refs/heads/main.zip) for the newest skills; numbered release archives are snapshots of their release date.
 
 Use [vlog-edit](.agents/skills/vlog-edit/SKILL.md) to turn multiple clips into a 16:9 weekly vlog and revise it from named drafts. It carries forward an approved local editing profile, anchors cuts and reactions to complete spoken phrases, checks moving face crops, supports readable app-demo layouts, and records music/audio choices. See the [copyable prompt](prompts/vlog-edit.md).
