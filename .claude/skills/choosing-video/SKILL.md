@@ -25,6 +25,15 @@ Read any pending changes in the local reference manifest. An unresolved source c
 
 ## Apply to new footage
 
+Start a clean project with the bundled initializer (standard library only):
+
+```sh
+python SKILL_DIR/scripts/create_project.py --out /path/to/new-project \
+  --sources /path/to/talking.mov /path/to/broll.mov
+```
+
+It copies the saved style and card geometry and creates empty source, graphics and request records. Add `--frames N` only when the edited 30 fps duration is known. It never copies media, invents word timings, overwrites an existing project or creates a verified `LATEST.json`. The sample copy is kept in `example-only.json`, separate from the actual blank graphics plan.
+
 Inspect sources and align the actual recorded words. Select good takes, remove dead air without clipping quiet syllables, and use short quiet audio splice fades. Remap the picture, matte, words, cards and music together after every timeline cut. Avoid dissolves that produce a doubled face at talking-head joins.
 
 Choose personal B-roll that shows the speaker and the activity described. Respect the user's prioritized source collections when relevant to the story. Verify the person, outfit, activity and location rather than relying on a filename. Keep raw footage unchanged.
