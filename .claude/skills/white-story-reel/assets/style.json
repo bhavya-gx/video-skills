@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "name": "White Story Reel",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30, "preview_width": 540},
+  "nominal_speech_speed": 1.01,
+  "typography": {
+    "font_family": "Helvetica Neue",
+    "font_style": "Bold",
+    "font_bundled": false,
+    "sizes": [68, 160],
+    "colour": "#FFFFFF",
+    "opacity": 1,
+    "ink_line_gap": 2,
+    "motion": "static",
+    "outline": false,
+    "shadow": false,
+    "backplate": false,
+    "large_layer": "behind-subject",
+    "base_safe_area": [80, 260, 1000, 1080],
+    "default_small_center_x": 540,
+    "default_small_bottom": 595,
+    "large_default_top": 560,
+    "phrase_rule": "Ordered parts concatenate to the current spoken caption once."
+  },
+  "picture": {
+    "colour": "natural-sdr-rec709",
+    "broll_default": "full",
+    "optional_explicit_layout": "white-letterbox",
+    "borders": false,
+    "blurred_fill": false,
+    "source_broll_audio": false,
+    "fixed_broll_ratio": null
+  },
+  "sound": {
+    "voice_first": true,
+    "target_lufs": -17,
+    "true_peak_ceiling_dbtp": -1,
+    "music_default": null,
+    "palette": ["round-pop", "low-plop", "light-pop", "soft-air", "magic-gentle", "magic-shimmer"],
+    "pop_peak_dbfs_range": [-27, -22.5],
+    "air_peak_dbfs_range": [-29, -28],
+    "magic_peak_dbfs_range": [-27, -25],
+    "placement": "Cue selected visual reveals, not every subtitle or a repeating timer.",
+    "fixed_event_count": null
+  }
+}

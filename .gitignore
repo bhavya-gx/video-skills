@@ -30,3 +30,7 @@ release/MANIFEST.json
 # Vlog workflow reference documents are public source.
 !.agents/skills/vlog-edit/references/
 !.claude/skills/vlog-edit/references/
+
+# White story preset documentation is public source.
+!.agents/skills/white-story-reel/references/
+!.claude/skills/white-story-reel/references/

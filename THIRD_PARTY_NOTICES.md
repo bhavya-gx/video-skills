@@ -26,3 +26,7 @@ The Choosing Video and Warm Vlog Intro skills include **Playfair Display**, an u
 - MODNet ONNX: https://huggingface.co/Xenova/modnet ; upstream MODNet is Apache-2.0: https://github.com/ZHKKKe/MODNet . The downloader verifies the tested file's SHA-256. Weights are not bundled in this repository.
 
 The package contains no Apple emoji font, commercial font, downloaded creator reference reel, private transcript, or third-party product screenshot. Icons are original geometric illustrations. Demonstration products and claims in the writing templates are explicitly fictional.
+
+## White Story Reel preset
+
+The White Story Reel compositor, timing tools and synthesized pop/magic sound code are original MIT-licensed work. No recorded voice, reference soundtrack, proprietary font or personal project is included. Helvetica Neue Bold requires a licensed local copy; any explicit font substitution is recorded. The illustrated layout uses the already bundled OFL Inter Tight font.
