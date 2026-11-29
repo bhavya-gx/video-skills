@@ -26,3 +26,7 @@ release/MANIFEST.json
 # Warm intro skill documentation is source.
 !.agents/skills/warm-vlog-intro/references/
 !.claude/skills/warm-vlog-intro/references/
+
+# Vlog workflow reference documents are public source.
+!.agents/skills/vlog-edit/references/
+!.claude/skills/vlog-edit/references/

@@ -7,6 +7,8 @@ Use the repository root containing `bootstrap.py`. Read `docs/project-format.md`
 
 Read `docs/editing-rules.md` before planning a cut and again before delivering: pace, captions, framing, sound and the delivery checklist. Where the renderer does not cover a rule, apply it in the project settings or say what it would take.
 
+When the user asks you to learn from revisions, read `docs/feedback-learning.md` and update their local editorial profile. Explicit saved preferences override template defaults; keep one-off cuts and music choices in the current project.
+
 Inspect actual source properties before planning. Use a transcript to distinguish false starts and duplicate takes from intentional repetition. Silence detection alone does not justify removing quiet speech. Keep raw files unchanged.
 
 Create a project from the chosen template with `python -m reelkit new --template NAME --source FILE --out PROJECT.json`, using the repository virtual-environment Python. Fill the titles from the spoken content; do not invent subtitle timing from a script. Transcription is local and may need an initial public model download.

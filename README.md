@@ -20,6 +20,26 @@ The full version with the editorial rules is [prompts/first-edit.md](prompts/fir
 
 Astra, Codex and Claude Code need your own access. The model is not included and is not open source. Everything else here is.
 
+## Weekly Vlog Edit skill
+
+Use the repository template or [download the current main branch](https://github.com/bhavya-gx/video-skills/archive/refs/heads/main.zip) for the newest skills; numbered release archives are snapshots of their release date.
+
+Use [vlog-edit](.agents/skills/vlog-edit/SKILL.md) to turn multiple clips into a 16:9 weekly vlog and revise it from named drafts. It carries forward an approved local editing profile, anchors cuts and reactions to complete spoken phrases, checks moving face crops, supports readable app-demo layouts, and records music/audio choices. See the [copyable prompt](prompts/vlog-edit.md).
+
+```text
+Use the vlog-edit skill to edit my weekly YouTube vlog.
+Footage: [LOCAL FOLDER]
+Dates: [DAY LABELS]
+Style: [MY LOCAL PROFILE OR THE OPTIONAL PLAYFUL VLOG PRESET]
+Deliverable: review draft
+```
+
+The optional [playful vlog preset](.agents/skills/vlog-edit/references/personal-vlog-preset.md) includes pink reactions, yellow bottom-left commentary, white centered activity labels and edge-to-edge video with no blurred fill. Other users can supply their own profile. New corrections are saved using the [feedback learning workflow](docs/feedback-learning.md); this is reusable local memory, not background training.
+
+**What you receive from this workflow:** a playable versioned MP4, the actual editable project/render commands, source-to-output mapping, a request checklist, validation evidence and a concise pending-asset list. The uncut compilation is a separate deliverable when requested. A final export uses the requested/source-appropriate resolution after review or an explicit final request. No private footage, meme bank, music, proprietary fonts or AI subscription is included.
+
+This skill guides an assistant using FFmpeg or another configured compositor. It does **not** add a one-click multi-track vlog editor to the existing portrait browser UI or ship a new executable vlog timeline engine. The other six skills and three portrait templates remain available.
+
 ## Pale Yellow Reel skill
 
 For a single lifestyle clip with a fixed title, use [pale-yellow-reel](.agents/skills/pale-yellow-reel/SKILL.md). It saves the approved four-second, 30 fps layout: pale-yellow lettering, fixed text placement and a lower, wider crop. It provides both 540×960 previews and 1080×1920 exports, with explicit source/output timing and validation.
