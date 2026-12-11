@@ -1,5 +1,7 @@
 # Editing rules for talking-head reels
 
+Apply the [universal editing and revision rules](universal-editing-rules.md) across projects. Current user instructions and the approved project style govern any conflicting defaults below.
+
 Every rule here came from a draft that was sent back. The skill reads this file before planning a cut and before delivering a render. The starter renderer handles some of it on its own (pause trimming, caption retiming, loudness, full-decode validation); the rest is the assistant's editorial call, with the user's review.
 
 ## Before anything renders
