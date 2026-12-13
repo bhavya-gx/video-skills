@@ -19,3 +19,5 @@ Examples of portable lessons: preserve complete syllables; resolve old-version t
 Examples of personal rules: yellow bottom-left, pink top-right, no black text backing, no blurred canvas fill, and extend-to-fill. Save these in the user's profile or an explicitly selected preset. Do not silently impose them on every user or on a different template.
 
 Keep personal profiles, media paths, chat quotations and review notes in ignored local project folders. Updating a public toolkit means exporting generalized workflow guidance and an explicitly shareable preset, not copying a user's chat history or media bank. A request to remember is not permission to publish. A separate request to update the repository authorizes only the relevant sanitized changes.
+
+For thumbnail and intro revisions, use [design continuity](thumbnail-intro-continuity.md) to retain approved layout, layer order, punctuation, source assets and handoff state.

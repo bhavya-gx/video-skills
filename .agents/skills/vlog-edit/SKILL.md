@@ -56,3 +56,5 @@ Maintain a checklist linking each user request to its source anchor, implementat
 Render to a candidate, verify picture/audio duration and sync, then save the requested version name. Preview before a high-quality final unless the user already requests final; use source-appropriate resolution and codec settings and disclose any source limitations. Deliver the playable video, editable project/render recipe, version/source mapping, request checklist and concise notes on unresolved assets. Replace a previous final only when authorized, retaining a recoverable prior export.
 
 Persist approved standing preferences using `docs/feedback-learning.md`. Keep project choices local. Nothing here runs in the background or learns from chats it cannot access; future runs reuse the saved files when loaded.
+
+For thumbnail and intro work, read `docs/thumbnail-intro-continuity.md` and the local approved manifest before producing new options. Preserve the selected template through narrow revisions.
