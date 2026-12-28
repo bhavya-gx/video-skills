@@ -5,6 +5,18 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 class SkillTests(unittest.TestCase):
+    def test_youtube_discovery_packages_match(self):
+        # Only portable instructions and interface metadata belong in this skill.
+        files = {'SKILL.md', 'agents/openai.yaml'}
+        packages = []
+        for parent in ('.agents', '.claude'):
+            folder = ROOT / parent / 'skills/youtube-discovery'
+            package = {path.relative_to(folder).as_posix(): path.read_bytes()
+                       for path in folder.rglob('*') if path.is_file() and path.name != '.DS_Store'}
+            self.assertEqual(set(package), files)
+            packages.append(package)
+        self.assertEqual(*packages)
+
     def test_codex_and_claude_skill_copies_match(self):
         codex=(ROOT/'.agents/skills/reel-edit/SKILL.md').read_text(encoding='utf-8')
         claude=(ROOT/'.claude/skills/reel-edit/SKILL.md').read_text(encoding='utf-8')

@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Discovery"
+  short_description: "Audit search traffic and connect published YouTube videos"
+  default_prompt: "Use $youtube-discovery to audit my published videos in YouTube Studio and suggest search and navigation improvements without making live edits."

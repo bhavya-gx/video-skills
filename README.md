@@ -49,6 +49,15 @@ The optional [playful vlog preset](.agents/skills/vlog-edit/references/personal-
 
 This skill guides an assistant using FFmpeg or another configured compositor. It does **not** add a one-click multi-track vlog editor to the existing portrait browser UI or ship a new executable vlog timeline engine. The existing skills and three portrait templates remain available.
 
+## YouTube Discovery skill
+
+Use [youtube-discovery](.agents/skills/youtube-discovery/SKILL.md) with YouTube Studio or a private analytics export to see how people find published videos. It separates Search from Browse and Suggested traffic, checks metadata and viewer links, and verifies any live edits you authorize. A [Claude Code copy](.claude/skills/youtube-discovery/SKILL.md) is included.
+
+```text
+Use $youtube-discovery to audit my published videos. Identify search opportunities
+and missing links between episodes. Leave the channel unchanged.
+```
+
 ## White Story Reel skill
 
 Use [white-story-reel](.agents/skills/white-story-reel/SKILL.md) for a **9:16 personal story** with static white Helvetica Neue Bold in two sizes, large words behind the actual speaker, selected full-screen B-roll, natural colour, gentle 1.01× pacing, and rounded pop/magic accents.
