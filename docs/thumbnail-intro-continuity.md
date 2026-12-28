@@ -27,3 +27,11 @@ Read the project's local editorial profile and latest approved artifact before m
 ## Carry the decision forward
 
 Update the local profile and approved manifest after acceptance. Mark earlier alternatives as superseded rather than allowing conflicting instructions to accumulate. Put a discoverable pointer in project instructions so the next edit loads the saved context before asking the user to repeat it. Follow current user instructions over saved defaults. File-backed continuity is not automatic model training or a guarantee that unrelated chats have loaded it.
+
+## Check a narrow revision
+
+1. Resolve each requested change against the named variant and its last accepted recipe. Keep separately named alternates independent.
+2. Translate screenshot annotations to coordinates on the clean image after accounting for any player margins. Preserve unmentioned positions and sizes.
+3. For temperature changes, record the baseline, adjustment and resulting mix. Grade the original once. Preserve the embedded colour profile and check luminance separately. Composite type and emoji after grading.
+4. For behind-subject lettering, inspect the continuous headline before masking and the silhouette at full size afterward. Correct gaps at the matte edge without painting over hair. Check legibility at phone size.
+5. Compare the delivered file with the checked export. Retain the prior version privately and distinguish a saved local replacement from an upload.

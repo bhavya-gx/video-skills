@@ -58,3 +58,7 @@ Render to a candidate, verify picture/audio duration and sync, then save the req
 Persist approved standing preferences using `docs/feedback-learning.md`. Keep project choices local. Nothing here runs in the background or learns from chats it cannot access; future runs reuse the saved files when loaded.
 
 For thumbnail and intro work, read `docs/thumbnail-intro-continuity.md` and the local approved manifest before producing new options. Preserve the selected template through narrow revisions.
+
+## Hand off the episode
+
+Follow [revision and episode handoff guidance](../../../docs/feedback-learning.md) and [thumbnail and intro continuity](../../../docs/thumbnail-intro-continuity.md). Save clean candidate frame timecodes, the standalone intro duration, the combined timeline and verification results with the local project. Keep references distinct from selected designs. Resolve the next episode from its own brief before carrying forward prior settings.
