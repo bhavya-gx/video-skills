@@ -24,7 +24,7 @@ These records still need inspected source ranges, real word/action anchors and c
 
 - Inspect real duration, orientation, resolution, frame rate, colour and audio streams; names and thumbnails are not enough. Inventory supplied clips and detected duplicates without deleting originals.
 - Keep original media and previous exports. When requested, keep a separate uncut assembly in supplied order at 1x with original audio; an edited draft must not replace it.
-- Resolve every timestamp against the user's named review version before inserting clips or changing speed. Locate the original clip and spoken/visible cue, then move that anchor through subsequent edits. Do not reuse a previous vlog's timecodes.
+- Use the named review cut as a fixed clock for the whole revision. Anchor every note to its source frame and spoken or visible cue before making any cuts. Map those anchors to the final timeline once.
 - Read any current “wait,” “brainstorm first,” “no other changes,” draft-only or final-export instruction literally. A short selection answer applies to the active option set; missing assets stay explicitly pending and cancelled choices are removed.
 
 ## Cut for meaning
@@ -35,11 +35,11 @@ Keep natural speed unless the user requests a change. Apply speed and warmth to 
 
 ## Make effects contextual
 
-Dates appear when the day is introduced, with the agreed style and entrance sound. A buffer belongs to an actual comic thinking pause and ends when speech resumes. A pink reaction frame or punch-in follows a visible mistake, aside or realization. Ordinary breaths and sincere explanations need neither.
+Show each date as the day begins, with its approved style and entrance sound. When moving a date, move the title and sound together once and check that neither remains at the old cue. A buffer belongs to an actual comic thinking pause and ends when speech resumes. A pink reaction frame or punch-in follows a visible mistake, aside or realization. Ordinary breaths and sincere explanations need neither.
 
 For memes, inspect the animation and any baked-in text, match the actual setup, and respect the user's bank and approval process. If they request three options first, supply three text options for each cue and wait for selection. For standalone reactions, finish the setup, pause the vlog picture and speech, show the chosen reaction (normally no more than three seconds), then resume the retained words. A user-requested full-frame overlay during speech is a different operation. Silent GIFs do not contain dialogue; document any added sound. Record asset provenance and do not promise that third-party memes are claim-free.
 
-Keep text wording, font, scale, colour, placement, backing and entrance sound consistent with the saved profile. A local screenshot correction does not authorize redesigning every caption. Do not introduce unsolicited jokes or change fundamental editing rules.
+Keep text wording, font, scale, colour, placement, backing and entrance sound consistent with the saved profile. Keep a screenshot correction local unless the user asks for a global change. For a global shadow removal, disable shadows on every caption and check each stage of the closing text animation. Preserve the approved colours, size, line breaks, position and timing. Do not introduce unsolicited jokes or change fundamental editing rules.
 
 ## Compose and mix
 
@@ -47,6 +47,7 @@ Keep text wording, font, scale, colour, placement, backing and entrance sound co
 - In every reaction zoom, check the face throughout entrance, hold and exit. Track its position when a fixed crop drifts; preserve headroom, chin and the relevant action.
 - Supporting B-roll follows the spoken cue and keeps the speaker's face clear. Screen recordings need enough area to read: when requested, allocate at least one-third of the frame, move the speaker aside, and crop empty margins rather than interface controls. Preserve demo playback continuity through cuts.
 - Keep dialogue intelligible, useful native reactions audible and music coherent across picture cuts. Duck the bed under speech, use brief intentional music-only sections, and blend intro/body music without fading the voice unnecessarily. Verify the licence for a selected music asset and store its source; royalty-free is not automatically public domain.
+- When extending existing music, continue from the next sample at the same tempo and keep muted camera audio silent. Listen across the join for a skipped or repeated beat.
 - Trigger one sound per continuous caption/effect, even if its footage crosses a picture cut. Avoid stacking the old sound during revisions.
 
 ## Apply selections from a review reel
@@ -62,5 +63,7 @@ Keep text wording, font, scale, colour, placement, backing and entrance sound co
 Maintain a checklist linking each user request to its source anchor, implementation, output time and verification. Check moving crops, full words at joins, cue timing, text readability, known pending placeholders, selected music and source audio. Use full-decode/format checks plus editorial inspection; a valid MP4 alone is not proof that the requested edit is right. When available, `python -m reelkit check` can flag technical issues, but its short-reel pause thresholds are review signals, not authority to delete a vlog's meaningful quiet moment.
 
 Render to a candidate, verify picture/audio duration and sync, then save the requested version name. Preview before a high-quality final unless the user already requests final; use source-appropriate resolution and codec settings and disclose any source limitations. Deliver the playable video, editable project/render recipe, version/source mapping, request checklist and concise notes on unresolved assets. Replace a previous final only when authorized, retaining a recoverable prior export.
+
+When asked for a prompt or text in chat, include the complete copy in the reply. For a caption list, use playback order, include the closing lines and preserve punctuation, symbols and line breaks.
 
 Persist approved standing preferences using `docs/feedback-learning.md`. Keep project choices local. Nothing here runs in the background or learns from chats it cannot access; future runs reuse the saved files when loaded.
