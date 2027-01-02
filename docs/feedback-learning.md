@@ -27,3 +27,9 @@ Store the name of the reviewed export or source reel beside each time range. For
 Record what must stay unchanged with each correction. For a global shadow removal, compare caption colours and layout even during the closing animation. Check a moved date and its sound at both the old and new times. For a music extension, verify beat continuity and the camera mute separately. Record whether the user requested copy inline.
 
 Keep project-specific colours, place markers and fade instructions in the active profile. Verify the rendered frames against the current choice and retire conflicting defaults. For an authorized media archive, verify the requested destination and its visibility before adding files. Limit the public skill change to reusable instructions and tests.
+
+## Final master and private review
+
+Keep a local record of the approved intro and body, the first body frame in the combined master and the clock used for each chapter or card. Rebuild from those anchors on each revision. Check for a doubled intro, repeated music, shifted links, duplicate targets and spacing conflicts. For a silent message overlay, verify both the privacy crop and the unchanged underlying audio.
+
+Record which local file passed the FFmpeg and native playback checks, including any differences and the result of a retest. Track the PCM master and playback copy separately. Preserve each approved title and thumbnail pairing and distinguish prepared alternatives from an active test. Record the visibility and settings verified in Studio, the reason for any unavailable control and which actions still require authorization.
