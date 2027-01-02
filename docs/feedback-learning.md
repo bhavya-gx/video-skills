@@ -24,4 +24,6 @@ Keep personal profiles, media paths, chat quotations and review notes in ignored
 
 Store the name of the reviewed export or source reel beside each time range. For selections from a compilation, record the full list of source fragments, the replacement range in the main timeline and the chosen audio source. Check the resulting order, frame count, sound at each boundary and any downstream overlays or cards. Preserve the unchanged selections when one shot is revised.
 
+Record what must stay unchanged with each correction. For a global shadow removal, compare caption colours and layout even during the closing animation. Check a moved date and its sound at both the old and new times. For a music extension, verify beat continuity and the camera mute separately. Record whether the user requested copy inline.
+
 Keep project-specific colours, place markers and fade instructions in the active profile. Verify the rendered frames against the current choice and retire conflicting defaults. For an authorized media archive, verify the requested destination and its visibility before adding files. Limit the public skill change to reusable instructions and tests.
