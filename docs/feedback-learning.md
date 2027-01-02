@@ -19,3 +19,9 @@ Examples of portable lessons: preserve complete syllables; resolve old-version t
 Examples of personal rules: yellow bottom-left, pink top-right, no black text backing, no blurred canvas fill, and extend-to-fill. Save these in the user's profile or an explicitly selected preset. Do not silently impose them on every user or on a different template.
 
 Keep personal profiles, media paths, chat quotations and review notes in ignored local project folders. Updating a public toolkit means exporting generalized workflow guidance and an explicitly shareable preset, not copying a user's chat history or media bank. A request to remember is not permission to publish. A separate request to update the repository authorizes only the relevant sanitized changes.
+
+## Corrections that use several clocks
+
+Store the name of the reviewed export or source reel beside each time range. For selections from a compilation, record the full list of source fragments, the replacement range in the main timeline and the chosen audio source. Check the resulting order, frame count, sound at each boundary and any downstream overlays or cards. Preserve the unchanged selections when one shot is revised.
+
+Keep project-specific colours, place markers and fade instructions in the active profile. Verify the rendered frames against the current choice and retire conflicting defaults. For an authorized media archive, verify the requested destination and its visibility before adding files. Limit the public skill change to reusable instructions and tests.

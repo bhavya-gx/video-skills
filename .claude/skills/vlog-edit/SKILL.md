@@ -49,6 +49,14 @@ Keep text wording, font, scale, colour, placement, backing and entrance sound co
 - Keep dialogue intelligible, useful native reactions audible and music coherent across picture cuts. Duck the bed under speech, use brief intentional music-only sections, and blend intro/body music without fading the voice unnecessarily. Verify the licence for a selected music asset and store its source; royalty-free is not automatically public domain.
 - Trigger one sound per continuous caption/effect, even if its footage crosses a picture cut. Avoid stacking the old sound during revisions.
 
+## Apply selections from a review reel
+
+- Label each note with its reference file. Map reel in/out points through every clip boundary to the original frames. A selection that spans two takes keeps both fragments. Replace the designated main sequence once, in the requested order, and recalculate later cues from their original anchors. Leave unrelated footage in place.
+- For a replacement vocal, listen for repeated phrases in the approved source. Match the performance to visible mouth movement and a shared beat or consonant. Mute the displaced camera track only for the selected range. Check both joins and confirm that the next selection uses its own sound. Describe any lead-in where the original camera changed musical position.
+- When restoring camera sound, rebuild the mix from the corresponding source samples. Listen for remaining score, doubled voices and missing effects across every camera change.
+- Check requested colours and location markers on the actual frames. Keep graphics above footage-only grading and fades. Record the frame where a fade begins and the frame that must first be fully black, then inspect both.
+- Recalculate interactive card positions after changing the running time. Preview each link at its spoken cue. Identify local previews separately from cards saved on the platform.
+
 ## Review and deliver
 
 Maintain a checklist linking each user request to its source anchor, implementation, output time and verification. Check moving crops, full words at joins, cue timing, text readability, known pending placeholders, selected music and source audio. Use full-decode/format checks plus editorial inspection; a valid MP4 alone is not proof that the requested edit is right. When available, `python -m reelkit check` can flag technical issues, but its short-reel pause thresholds are review signals, not authority to delete a vlog's meaningful quiet moment.
