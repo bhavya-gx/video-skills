@@ -58,6 +58,19 @@ Keep text wording, font, scale, colour, placement, backing and entrance sound co
 - Check requested colours and location markers on the actual frames. Keep graphics above footage-only grading and fades. Record the frame where a fade begins and the frame that must first be fully black, then inspect both.
 - Recalculate interactive card positions after changing the running time. Preview each link at its spoken cue. Identify local previews separately from cards saved on the platform.
 
+## Finish the combined cut
+
+- Join the approved standalone intro once to the clean body. Check for an intro already present and for body footage included in a preview. Keep the intro’s embedded mix intact, with no second music layer. Inspect the last intro frame, first body frame and first complete spoken line.
+- Keep approved message overlays silent. Crop unrelated messages and identifiers from every visible frame, check readability and compare the underlying dialogue and music with the approved mix.
+- Save the highest-quality requested local master before a private review upload. Use the original mix for a lossless PCM master when available. Keep compressed playback copies separate and disclose any source limits.
+- Decode the saved file end to end with FFmpeg and the target system’s native player or decoder where available. Record each result separately. Compare frame and sample counts, timestamps and sync at the join and end. If one decoder fails, check the container and codec configuration, repair the affected delivery and retest.
+
+## Prepare a private review
+
+- Rebuild chapter and card times from their original anchors. For a straight prepend, add the actual intro frame count once to body-relative cues. Leave cues already on the combined clock alone. Check the opening chapter, ordering, spacing, duplicate destinations and actual spoken references before saving. Keep end screens clear of closing text.
+- When three title and thumbnail pairs are requested, keep the approved pairings and order. Preserve private visibility. Keep the alternatives ready locally and leave public experiments off. Publication or test activation requires separate authorization.
+- Check the existing upload before retrying. If Studio hides or rejects a feature, retain its exact settings in the local plan, explain the constraint and report what remains pending. Verify saved settings by reopening the video. Keep the review private even when a feature is unavailable.
+
 ## Review and deliver
 
 Maintain a checklist linking each user request to its source anchor, implementation, output time and verification. Check moving crops, full words at joins, cue timing, text readability, known pending placeholders, selected music and source audio. Use full-decode/format checks plus editorial inspection; a valid MP4 alone is not proof that the requested edit is right. When available, `python -m reelkit check` can flag technical issues, but its short-reel pause thresholds are review signals, not authority to delete a vlog's meaningful quiet moment.
